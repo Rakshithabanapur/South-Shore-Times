@@ -1,0 +1,19 @@
+.advertisement-section {
+  width: 100%;
+  margin-block: clamp(1.2rem, 3vh, 2rem);
+}
+
+.advertisement {
+  max-width: min(85vw, 70rem);
+  margin-inline: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.advertisement img {
+  width: 100%;
+  max-width: min(80vw, 65rem);
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
